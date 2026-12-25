@@ -4,91 +4,91 @@
     "33": {
       "title": "FrozenTech",
       "mc_version": "1.21.1",
-      "status": "not_tested",
+      "status": "not_launching",
       "fix_version": 1,
       "files": []
     },
     "34": {
       "title": "HardTech",
       "mc_version": "1.21.1",
-      "status": "not_tested",
+      "status": "launching",
       "fix_version": 1,
       "files": []
     },
     "36": {
       "title": "PokeWorld",
       "mc_version": "1.21.1",
-      "status": "not_tested",
+      "status": "launching",
       "fix_version": 1,
       "files": []
     },
     "84": {
       "title": "Pixelmon",
       "mc_version": "1.16.5",
-      "status": "not_tested",
+      "status": "launching",
       "fix_version": 1,
       "files": []
     },
     "87": {
       "title": "HiTech",
       "mc_version": "1.12.2",
-      "status": "not_tested",
+      "status": "not_launching",
       "fix_version": 1,
       "files": []
     },
     "88": {
       "title": "Industrial",
       "mc_version": "1.21.1",
-      "status": "not_tested",
+      "status": "not_launching",
       "fix_version": 1,
       "files": []
     },
     "89": {
       "title": "HiTech",
       "mc_version": "1.7.10",
-      "status": "not_tested",
+      "status": "not_launching",
       "fix_version": 1,
       "files": []
     },
     "90": {
       "title": "HitechClassic",
       "mc_version": "1.7.10",
-      "status": "not_tested",
+      "status": "not_launching",
       "fix_version": 1,
       "files": []
     },
     "92": {
       "title": "OneBlock",
       "mc_version": "1.7.10",
-      "status": "not_tested",
+      "status": "not_launching",
       "fix_version": 1,
       "files": []
     },
     "93": {
       "title": "ParasiteTech",
       "mc_version": "1.12.2",
-      "status": "not_tested",
+      "status": "not_launching",
       "fix_version": 1,
       "files": []
     },
     "95": {
       "title": "TechnoMagicRPG",
       "mc_version": "1.7.10",
-      "status": "not_tested",
+      "status": "not_launching",
       "fix_version": 1,
       "files": []
     },
     "96": {
       "title": "TechnoMagic",
       "mc_version": "1.7.10",
-      "status": "not_tested",
+      "status": "not_launching",
       "fix_version": 1,
       "files": []
     },
     "97": {
       "title": "LazorCraft",
       "mc_version": "1.5.2",
-      "status": "not_tested",
+      "status": "not_launching",
       "fix_version": 1,
       "files": []
     },
@@ -102,28 +102,28 @@
     "103": {
       "title": "TechnoMagic",
       "mc_version": "1.21.1",
-      "status": "not_tested",
+      "status": "launching",
       "fix_version": 1,
       "files": []
     },
     "105": {
       "title": "GregTech",
       "mc_version": "1.12.2",
-      "status": "not_tested",
+      "status": "not_launching",
       "fix_version": 1,
       "files": []
     },
     "107": {
       "title": "BunkerTech",
       "mc_version": "1.21.1",
-      "status": "not_tested",
+      "status": "not_launching",
       "fix_version": 1,
       "files": []
     },
     "109": {
       "title": "HardEvolution",
       "mc_version": "1.21.1",
-      "status": "not_tested",
+      "status": "not_launching",
       "fix_version": 1,
       "files": []
     }
