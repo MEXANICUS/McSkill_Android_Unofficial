@@ -32,7 +32,7 @@
     "87": {
       "title": "HiTech",
       "mc_version": "1.12.2",
-      "status": "not_launching",
+      "status": "launching_with_errors",
       "fix_version": 1,
       "files": []
     },
@@ -67,7 +67,7 @@
     "93": {
       "title": "ParasiteTech",
       "mc_version": "1.12.2",
-      "status": "not_launching",
+      "status": "launching_with_errors",
       "fix_version": 1,
       "files": []
     },

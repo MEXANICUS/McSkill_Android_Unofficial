@@ -27,6 +27,7 @@ MANIFEST_PATH = os.path.join(BASE_DIR, "manifest.json")
 STATUS_CHOICES = [
     ("not_tested", "Не проверено", "#E6B800", "#1a1a1a"),
     ("not_launching", "Не запускается", "#E53935", "#ffffff"),
+    ("launching_with_errors", "Запускается с ошибками", "#FB8C00", "#1a1a1a"),
     ("launching", "Запускается", "#29B6F6", "#102027"),
     ("optimized", "Оптимизировано", "#43A047", "#ffffff"),
 ]
@@ -169,12 +170,12 @@ class ManifestEditor(tk.Tk):
         for code, label, bg, fg in STATUS_CHOICES:
             rb = tk.Radiobutton(
                 status_frame, text=label, value=code, variable=self.status_var,
-                indicatoron=0, width=17, pady=8, bg=bg, fg=fg,
+                indicatoron=0, width=max(17, len(label)), pady=8, bg=bg, fg=fg,
                 activebackground=bg, activeforeground=fg,
                 selectcolor=bg, relief="raised", bd=2,
                 command=self._on_status_changed,
             )
-            rb.pack(side="left", padx=4)
+            rb.pack(side="left", padx=3)
             self.status_buttons[code] = rb
 
         meta = ttk.Frame(self, padding=(10, 0, 10, 8))
